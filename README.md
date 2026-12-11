@@ -23,6 +23,7 @@ The narrower range, the better resolution of the equation's solution. For the cu
 This value is an approach to the infinitesimal form of <a href="https://www.codecogs.com/eqnedit.php?latex=d\xi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?d\xi" title="d\xi" /></a>.
 Thus from the two simple equations in part 1, <a href="https://www.codecogs.com/eqnedit.php?latex=\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\theta" title="\theta" /></a> can be obtained.
 To get every value of <a href="https://www.codecogs.com/eqnedit.php?latex=\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\theta" title="\theta" /></a> for every value of <a href="https://www.codecogs.com/eqnedit.php?latex=\xi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\xi" title="\xi" /></a>, iterates two simple equations. Thus, the solution of <a href="https://www.codecogs.com/eqnedit.php?latex=\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\theta" title="\theta" /></a> can be obtained.
+edited
 
 ### 3. Implemented on Python 3
 At this time Python 3 is used to do iterations, as mentioned in section 2, and make plot <a href="https://www.codecogs.com/eqnedit.php?latex=\xi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\xi" title="\xi" /></a> against <a href="https://www.codecogs.com/eqnedit.php?latex=\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\theta" title="\theta" /></a>.
